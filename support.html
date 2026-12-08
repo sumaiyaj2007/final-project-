@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Services - Children's Hope</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #222;
+            margin: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #1769ed;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 8px;
+        }
+
+        .navbar .nav-link:hover {
+            color: #cce5ff !important;
+        }
+
+        .dropdown-menu {
+            background-color: white;
+            border: none;
+        }
+
+        .dropdown-menu .dropdown-item {
+            color: black;
+            padding: 10px 18px;
+        }
+
+        .dropdown-menu .dropdown-item:hover {
+            background-color: #1769ed;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-image {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        /* Section Titles */
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .title-line {
+            width: 75px;
+            height: 4px;
+            background-color: #19b8d0;
+            margin: 0 auto 35px;
+            border-radius: 5px;
+        }
+
+        /* Introduction */
+        .intro {
+            padding: 65px 0;
+            text-align: center;
+        }
+
+        .intro h2 {
+            font-size: 27px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        .intro p {
+            max-width: 850px;
+            margin: 20px auto 0;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        /* Quote Section */
+        .quote-section {
+            background-color: #1769ed;
+            color: white;
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .quote-icon {
+            font-size: 38px;
+            color: #b9f3ff;
+        }
+
+        .quote-section blockquote {
+            max-width: 900px;
+            margin: 15px auto;
+            font-size: 25px;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+
+        .quote-section h5 {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .quote-section p {
+            margin-bottom: 0;
+            color: #e4efff;
+        }
+
+        /* Our Initiatives */
+        .initiatives {
+            padding: 65px 0;
+            background-color: #f8f9fa;
+        }
+
+        .initiative-card {
+            background-color: white;
+            border: 1px solid #dce6f5;
+            border-top: 5px solid #1769ed;
+            border-radius: 8px;
+            height: 100%;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .initiative-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+        }
+
+        .initiative-card img {
+            display: block;
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .initiative-content {
+            padding: 22px;
+        }
+
+        .initiative-content h4 {
+            color: #1769ed;
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .initiative-content p {
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        /* Home Visits Image Adjustment */
+        .home-visit-img {
+            object-position: center;
+        }
+
+        /* Closing Section */
+        .closing {
+            background-color: #f1f3f5;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        .closing h2 {
+            font-weight: bold;
+        }
+
+        .closing p {
+            max-width: 750px;
+            margin: 15px auto 0;
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #eeeeee;
+            color: black;
+            padding: 30px 0;
+        }
+
+        .footer-info p {
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        .footer-links {
+            flex-wrap: wrap;
+        }
+
+        .footer-links h5 {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .footer-links a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #1769ed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            .hero {
+                height: 280px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .intro {
+                padding: 45px 15px;
+            }
+
+            .intro h2 {
+                font-size: 22px;
+            }
+
+            .quote-section blockquote {
+                font-size: 20px;
+            }
+
+            .initiatives {
+                padding: 45px 0;
+            }
+
+            .initiative-card img {
+                height: 210px;
+            }
+
+            .footer-info {
+                margin-bottom: 15px;
+            }
+        }
+
+        @media (max-width: 576px) {
+
+            .hero {
+                height: 250px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .initiative-card img {
+                height: 210px;
+            }
+
+            .footer-links {
+                gap: 15px !important;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="image/Children’s Hope Circular Monogram Logo.png"
+                     alt="Children's Hope Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#"
+                           role="button" data-bs-toggle="dropdown">
+                            About Us
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="education.html">Education</a></li>
+                            <li><a class="dropdown-item" href="healthcare.html">Healthcare</a></li>
+                            <li><a class="dropdown-item" href="disability.html">Disability</a></li>
+                            <li><a class="dropdown-item" href="community.html">Community Development</a></li>
+                            <li><a class="dropdown-item" href="support.html">Support Services</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Journal.html">Journal</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <img src="image/support.jpeg"
+             class="hero-image"
+             alt="Children's Hope support services">
+
+        <div class="hero-content">
+            <h1>Support Services</h1>
+        </div>
+
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="intro">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                CHILDREN NEED SUPPORT BOTH INSIDE AND OUTSIDE THE CLASSROOM
+            </h2>
+
+            <div class="title-line"></div>
+
+            <p>
+                At Children's Hope, we believe that every child needs support
+                to achieve their goals. Our Support Services programme provides
+                guidance according to each student's individual needs.
+                From exam coaching to home visits, we work to make sure that
+                every student receives the care and support they need to succeed.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- Amena's Quote -->
+    <section class="quote-section">
+
+        <div class="container">
+
+            <i class="bi bi-quote quote-icon"></i>
+
+            <blockquote>
+                “When I needed someone to talk to, Children's Hope was there
+                to offer much needed advice. I've made better decisions
+                because of it.”
+            </blockquote>
+
+            <h5>Amena Begum</h5>
+
+            <p>Single mother of three children</p>
+
+        </div>
+    </section>
+
+
+    <!-- Our Initiatives -->
+    <section class="initiatives">
+
+        <div class="container">
+
+            <h2 class="section-title">Our Initiatives</h2>
+
+            <div class="title-line"></div>
+
+            <div class="row g-4">
+
+                <!-- Initiative 1 -->
+                <div class="col-12 col-md-6 d-flex">
+
+                    <div class="initiative-card w-100">
+
+                        <img src="image/engli.jpeg"
+                             alt="Students learning together">
+
+                        <div class="initiative-content">
+
+                            <h4>PARTNERSHIP SCHEME</h4>
+
+                            <p>
+                                We work with recognised organisations to
+                                provide students with opportunities to
+                                develop their skills. Our partnership with
+                                English Exchange gives students access to
+                                different methods of learning.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Initiative 2 -->
+                <div class="col-12 col-md-6 d-flex">
+
+                    <div class="initiative-card w-100">
+
+                        <img src="image/020.jpg"
+                             alt="Student receiving academic coaching">
+
+                        <div class="initiative-content">
+
+                            <h4>SPECIALIST COACHING</h4>
+
+                            <p>
+                                Students who perform well in science subjects
+                                can receive specialised coaching and regular
+                                supervision. This support helps students
+                                prepare for professional courses such as
+                                medicine and engineering.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Initiative 3 -->
+                <div class="col-12 col-md-6 d-flex">
+
+                    <div class="initiative-card w-100">
+
+                        <img src="image/gra.jpeg"
+                             alt="Student meeting with a staff member">
+
+                        <div class="initiative-content">
+
+                            <h4>REFERRAL SCHEME</h4>
+
+                            <p>
+                                Each sponsored child receives support from
+                                an allocated staff member known as a
+                                Referred Person. They arrange regular
+                                meetings to discuss academic progress,
+                                concerns and personal challenges.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Initiative 4: Home Visits -->
+                <div class="col-12 col-md-6 d-flex">
+
+                    <div class="initiative-card w-100">
+
+                        <img src="image/home.jpeg"
+                             class="home-visit-img"
+                             alt="Family receiving support">
+
+                        <div class="initiative-content">
+
+                            <h4>HOME VISITS</h4>
+
+                            <p>
+                                Our staff regularly visit students' homes
+                                to build strong relationships with their
+                                families and understand their individual
+                                needs. These visits allow us to learn more
+                                about students' home environments, study
+                                habits and challenges. By communicating
+                                with parents, we can provide better guidance
+                                and support for each child's education
+                                and development.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Closing Section -->
+    <section class="closing">
+
+        <div class="container">
+
+            <h2>Together, We Can Make a Difference</h2>
+
+            <p>
+                Every child deserves the opportunity to learn, grow and
+                achieve their dreams. With the right guidance and support,
+                we can help children build a brighter future.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="container-fluid mt-3">
+
+        <div class="container">
+
+            <div class="row align-items-center text-center">
+
+                <div class="col-12 col-md-6 footer-info">
+
+                    <p>
+                        <i class="bi bi-c-circle"></i>
+                        Registered address: 110-112 Parkway Camden,
+                        London, NW1 7AN
+                        <br>
+                        All Rights Reserved.
+                        Registered charity number: 1111002
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-md-6">
+
+                    <div class="d-flex gap-4 footer-links justify-content-center">
+
+                        <h5><a href="index.html">Home</a></h5>
+
+                        <h5><a href="contact.html">Contact Us</a></h5>
+
+                        <h5><a href="Journal.html">Journal</a></h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

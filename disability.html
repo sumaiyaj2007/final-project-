@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disability - Children's Hope</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #000000;
+            margin: 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #1769ed;
+            padding: 12px 0;
+        }
+
+        .navbar-brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .navbar .nav-link {
+            color: white !important;
+            font-size: 16px;
+            margin: 0 8px;
+        }
+
+        .navbar .nav-link:hover {
+            color: #dce8ff !important;
+        }
+
+        .dropdown-menu {
+            background-color: white;
+            border: none;
+        }
+
+        .dropdown-menu .dropdown-item {
+            color: black;
+        }
+
+        .dropdown-menu .dropdown-item:hover {
+            background-color: #1769ed;
+            color: white;
+        }
+
+        /* Hero Banner */
+        .hero {
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                url("image/2.jpg.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            min-height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        /* Section Headings */
+        .section-title {
+            font-size: 30px;
+            font-weight: bold;
+            color: #000000;
+            text-align: center;
+        }
+
+        .title-line {
+            width: 65px;
+            height: 4px;
+            background-color: #19b8d0;
+            margin: 15px auto 30px;
+        }
+
+        .section-text {
+            color: #000000;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* Initiative and Activity Cards */
+        .content-card {
+            height: 100%;
+            border: none;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+            transition: 0.3s;
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .content-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .content-card h4 {
+            color: #000000;
+            font-weight: bold;
+        }
+
+        .content-card p {
+            color: #000000;
+            line-height: 1.7;
+        }
+
+        /* Closing Section */
+        .closing-section {
+            background-color: #f4f6f8;
+            padding: 55px 15px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #eeeeee;
+            color: #000000;
+            padding: 35px 0;
+        }
+
+        footer p,
+        footer a {
+            color: #000000;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #1769ed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            .hero {
+                min-height: 280px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+
+            .navbar-brand img {
+                width: 55px;
+                height: 55px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="image/Children’s Hope Circular Monogram Logo.png"
+                     alt="Children's Hope Logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    
+
+                    <!-- About Us Dropdown -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle"
+                           href="#"
+                           role="button"
+                           data-bs-toggle="dropdown">
+
+                            About Us
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="education.html">Education</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="health.html">Healthcare</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="disability.html">Disability</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="community.html">Community Development</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="support.html">Support Services</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="Journal.html">Journal</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>Supporting Every Child</h1>
+
+        </div>
+
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="container py-5">
+
+        <h2 class="section-title">Disability Support</h2>
+
+        <div class="title-line"></div>
+
+        <p class="section-text text-center">
+
+            We are dedicated to addressing the diverse and specialised needs
+            of people with disabilities and fostering understanding in the
+            wider community.
+
+        </p>
+
+    </section>
+
+
+    <!-- OUR INITIATIVES -->
+    <section class="container py-5">
+
+        <h2 class="section-title">Our Initiatives</h2>
+
+        <div class="title-line"></div>
+
+        <div class="row g-4">
+
+            <!-- Initiative 1 -->
+            <div class="col-md-6">
+
+                <div class="card content-card">
+
+                    <img
+                        src="image/mind.jpeg"
+                        class="card-img-top"
+                        alt="Care and support for children">
+
+                    <div class="card-body p-4">
+
+                        <h4>The Disability Support Centre</h4>
+
+                        <p>
+                            The Children's Hope Disability Support Centre
+                            was established to support children with
+                            differing or special needs in Dhaka's slum
+                            communities. It focuses on accessibility and
+                            inclusivity by providing financial, nutritional
+                            and medical support, along with enrichment
+                            activities for children's social and mental
+                            well-being.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Initiative 2 -->
+            <div class="col-md-6">
+
+                <div class="card content-card">
+
+                    <img
+                        src="image/038 (1).jpg"
+                        class="card-img-top"
+                        alt="Financial support for families">
+
+                    <div class="card-body p-4">
+
+                        <h4>Financial Support</h4>
+
+                        <p>
+                            Caring for a child with disabilities can create
+                            financial challenges for the whole family.
+                            Children's Hope gives families preferential
+                            access to sustainable livelihood grants.
+                            These grants help families establish home-run
+                            businesses and improve their household income.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WIDE RANGE OF ACTIVITIES -->
+    <section class="container py-5">
+
+        <h2 class="section-title">A Wide Range of Activities</h2>
+
+        <div class="title-line"></div>
+
+        <div class="row g-4">
+
+            <!-- Activity 1 -->
+            <div class="col-md-6">
+
+                <div class="card content-card">
+
+                    <img
+                        src="image/_DISABILITY+Moyna+with+Nazma+Begum+-2+(1).jpg"
+                        class="card-img-top"
+                        alt="Children taking part in activities">
+
+                    <div class="card-body p-4">
+
+                        <h4>My daughter was born severely disabled and I had no choice but to give up my job</h4>
+
+                        <p>
+                            “I used to work in handicrafts before the birth of my second child, Moyna. My daughter was born severely disabled and I had no choice but to give up my job and look after her because there was no other way our family could provide her with the appropriate care. Life was difficult before Children’s Hope helped us. I was very down as I could not contribute money towards my families needs, and I was dependent on my husband’s low wages as a driver. I was even unable to spend quality time with my son. The respite care provided by Children’s Hope has renewed my life, allowing me to get back into work and be independent again.  Moyna is now 4 years old and thriving with the extra help and care provided. “ Nazma Begum. <br>Written by Nabil Al-Jannati.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Activity 2 -->
+            <div class="col-md-6">
+
+                <div class="card content-card">
+
+                    <img
+                        src="image/DISABILITY+Amena.jpg"
+                        alt="Family outdoor activity">
+
+                    <div class="card-body p-4">
+
+                        <h4>My name is Amena and Respite care has changed all our lives</h4>
+
+                        <p>
+                            “My name is Amena. My son is a registered disabled child in Children’s Hope respite care. Now, because he gets this care, I can now go to work as a maid, cooking and cleaning, as I cannot rely on my husband’s earnings because he is ill with diabetes and a heart complaint.  Thanks to Children's Hope, not only does my son receive care and decent nutrition, it also gives me the opportunity to regain more control over what happens to my family by allowing me to save some money for my son and to send my other daughter to school. Respite care has changed all our lives.”<br>Written by Nabil Al-Jannati.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Closing Section -->
+    <section class="closing-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Building an Inclusive Community
+            </h2>
+
+            <div class="title-line"></div>
+
+            <p class="section-text">
+
+                Every child deserves care, support and the opportunity
+                to develop their abilities. Together, we can build a
+                community where children with disabilities and their
+                families feel valued, included and supported.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    
+    <footer class="container-fluid bg-body-tertiary mt-3 py-4">
+
+        <div class="container">
+
+            <div class="row align-items-center text-center">
+
+                <div class="col-12 col-md-6 footer-info">
+                    <p>
+                        <i class="bi bi-c-circle"></i>
+                        Registered address: 110-112 Parkway Camden,
+                        London, NW1 7AN
+                        <br>
+                        All Rights Reserved.
+                        Registered charity number: 1111002
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="d-flex gap-4 footer-links justify-content-center">
+
+                        <h5>
+                            <a class="nav-link" href="index.html">Home</a>
+                        </h5>
+
+                        <h5>
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </h5>
+
+                        <h5>
+                            <a class="nav-link" href="Journal.html">Journal</a>
+                        </h5>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap 5 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

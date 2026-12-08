@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education - Children's Hope</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #000000;
+        }
+
+        /* Make all webpage text black */
+        p, h1, h2, h3, h4, h5, h6,
+        span, li, label {
+            color: #000000;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #1769ed;
+            padding: 8px 0;
+            min-height: 80px;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        .navbar-brand img {
+            display: block;
+            height: 60px;
+            width: auto;
+            max-width: 180px;
+            object-fit: contain;
+        }
+
+        .navbar .navbar-nav {
+            margin-left: auto;
+            align-items: center;
+        }
+
+        .navbar .nav-link {
+            color: white;
+            margin-left: 18px;
+            font-size: 16px;
+        }
+
+        .navbar .nav-link:hover {
+            color: #dce8ff;
+        }
+
+        /* Dropdown */
+        .dropdown-menu {
+            background-color: white;
+            border: none;
+        }
+
+        .dropdown-item {
+            color: black;
+        }
+
+        .dropdown-item:hover {
+            background-color: #1769ed;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            width: 100%;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            color: white;
+        }
+
+        .hero img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 40%;
+            z-index: 0;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.50);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 60px 20px;
+            max-width: 950px;
+        }
+
+        .hero h1,
+        .hero h3,
+        .hero p {
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .hero h3 {
+            font-size: 21px;
+            line-height: 1.6;
+            font-weight: normal;
+        }
+
+        .hero p {
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        /* Introduction */
+        .intro {
+            padding: 55px 15px;
+            text-align: center;
+        }
+
+        .intro p {
+            color: #000000 !important;
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: black;
+        }
+
+        .underline {
+            width: 70px;
+            height: 3px;
+            background-color: #19b8d0;
+            margin: 15px auto 25px;
+        }
+
+        /* Education Cards */
+        .education-card {
+            border: none;
+            height: 100%;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+        }
+
+        .education-card img {
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .education-card h5 {
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: black;
+        }
+
+        .education-card p {
+            color: #000000 !important;
+        }
+
+        /* Closing Section */
+        .closing {
+            background-color: #f4f6f8;
+            padding: 45px 15px;
+            text-align: center;
+            margin-top: 55px;
+        }
+
+        .closing p {
+            color: black !important;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #eeeeee;
+            padding: 30px 0;
+            color: #000000;
+            font-size: 14px;
+        }
+
+        footer p {
+            color: black;
+        }
+
+        footer a {
+            color: #000000;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        footer a:hover {
+            color: #1769ed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            .hero {
+                min-height: 380px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero h3 {
+                font-size: 17px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .intro {
+                padding: 40px 20px;
+            }
+
+            .intro p {
+                font-size: 16px;
+            }
+
+            .navbar .navbar-nav {
+                align-items: flex-start;
+            }
+
+            .navbar .nav-link {
+                margin-left: 0;
+            }
+
+            footer {
+                text-align: center;
+            }
+
+            footer .footer-links {
+                margin-top: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <img src="image/Children’s Hope Circular Monogram Logo.png"
+                 alt="Children's Hope Logo">
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                
+
+                <li class="nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle" href="#"
+                        role="button" data-bs-toggle="dropdown">
+                        About Us
+                    </a>
+
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="education.html">Education</a></li>
+                                <li><a class="dropdown-item" href="health.html">Health</a></li>
+                                <li><a class="dropdown-item" href="disability.html">Disability</a></li>
+                                <li><a class="dropdown-item" href="community.html">Community Development</a></li>
+                                <li><a class="dropdown-item" href="support.html">Support Services</a></li>
+                            </ul>
+
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="Journal.html">Journal</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <img src="image/ed.jpeg" alt="Students in school">
+
+    <div class="hero-content">
+
+        <h1>Education</h1>
+
+        <h3>
+            Through our education sponsorship programme, we see a
+            generation of young people emerging who are hugely engaged
+            and determined to make a difference.
+        </h3>
+
+        <p>
+            Syed Abdul Mannan - Chair of Children's Hope
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Introduction -->
+<section class="intro container">
+
+    <p>
+        Children's Hope has helped 131 sponsored students graduate from
+        university. Every single student is the first in their family
+        to attend and successfully complete a Bachelors. We are honoured
+        to help each of these students to break the cycle of poverty.
+    </p>
+
+</section>
+
+
+<!-- Three Education Sections -->
+<section class="container pb-4">
+
+    <div class="row g-4">
+
+        <!-- Quality Education -->
+        <div class="col-md-4">
+
+            <div class="card education-card">
+
+                <img src="image/special.jpeg"
+                    class="card-img-top"
+                    alt="Children learning in a classroom">
+
+                <div class="card-body text-center">
+
+                    <h5>VALUABLE SUPPORT SCHEME AND SPECIALIST COACHING</h5>
+
+                    <p>
+                        We understand that school comes with its own set of challenges. At Children’s Hope, we are deeply invested in the success and well-being of each child in our programme. As such, we conduct regular intervention and coaching sessions to give every student the specialised support they need to achieve to the best of their ability. We also provide university entrance coaching to ensure our students equal access to top Bangladeshi universities.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Equal Opportunity -->
+        <div class="col-md-4">
+
+            <div class="card education-card">
+
+                <img src="image/ca.ad.jpeg"
+                    class="card-img-top"
+                    alt="Children studying together">
+
+                <div class="card-body text-center">
+
+                    <h5>CAREER ADVICE SESSIONS</h5>
+
+                    <p>
+                        Our support scheme doesn't end after graduation. To ensure the best chance of success for our sponsored students, we provide expert career advice sessions to help guide students towards the right careers for them. We work with each student to tailor a plan for their professional future. Once graduated, we also help our students to secure permanent employment.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Bright Future -->
+        <div class="col-md-4">
+
+            <div class="card education-card">
+
+                <img src="image/it.jpeg"
+                    class="card-img-top"
+                    alt="Happy school children">
+
+                <div class="card-body text-center">
+
+                    <h5>IT Support Programme</h5>
+
+                    <p>
+                        Marginalised communities in Bangladesh still face significant hurdles in accessing education due a lack of information technology. The Children’s Hope IT support programme was commissioned by New Look LTD to increase access to tech in Dhaka and enhance the learning process for our sponsored students.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Closing Section -->
+<section class="closing">
+
+    <div class="container text-center">
+
+            <h5>Our Holistic Approach to Education</h5>
+
+            <span class="border border-2 border-info rounded d-block w-25 mx-auto"></span>
+
+            <p class="mt-3">
+                A child’s education does not end in the classroom. As such, Children’s Hope is committed to bridging the gap between students’ academic and personal lives through our RP Mentor Programme. This programme aims to support students’ mental and physical wellbeing and create a safe-space for communication and personal growth.
+            </p>
+
+        </div>
+
+</section>
+
+
+<!-- Footer -->
+<footer class="container-fluid bg-body-tertiary mt-3 py-4">
+
+        <div class="container">
+
+            <div class="row align-items-center text-center">
+
+                <div class="col-12 col-md-6 footer-info">
+                    <p>
+                        <i class="bi bi-c-circle"></i>
+                        Registered address: 110-112 Parkway Camden,
+                        London, NW1 7AN
+                        <br>
+                        All Rights Reserved.
+                        Registered charity number: 1111002
+                    </p>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="d-flex gap-4 footer-links justify-content-center">
+
+                        <h5>
+                            <a class="nav-link" href="index.html">Home</a>
+                        </h5>
+
+                        <h5>
+                            <a class="nav-link" href="contact.html">Contact Us</a>
+                        </h5>
+
+                        <h5>
+                            <a class="nav-link" href="Journal.html">Journal</a>
+                        </h5>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+<!-- Bootstrap 5 JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
